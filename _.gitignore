@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+myenv/
+.venv/
+
+# Packet captures can contain sensitive data - never commit them
+*.pcap
+*.pcapng
+*.cap
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
