@@ -12,9 +12,6 @@ Think of it as a Linux-native alternative to the Windows-only Colasoft Packet Bu
 > Hacker) syllabus, the lab tooling assumed Windows. I use Ubuntu, so I built my own packet
 > builder to see exactly how packets and TCP flags behave at the byte level.
 
-> This project is independent. It is inspired by Colasoft Packet Builder and is **not affiliated
-> with or endorsed by Colasoft**.
-
 ---
 
 ## Features
