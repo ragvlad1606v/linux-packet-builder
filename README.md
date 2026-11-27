@@ -1,3 +1,4 @@
+<img width="900" height="506" alt="demo" src="https://github.com/user-attachments/assets/9ecc19f5-aa84-4df2-9add-9d763a4afc2a" />
 # Linux Packet Builder
 
 A graphical **packet crafting tool for Linux**, built with Python, Scapy and PyQt5.
@@ -5,10 +6,6 @@ Build a packet layer by layer, edit any field, inspect the raw bytes, and send i
 Think of it as a Linux-native alternative to the Windows-only Colasoft Packet Builder.
 
 ![Screenshot](docs/screenshot.png)
-
-## 🎥 Project Tutorial
-
-<video src="./docs/compressed.mp4" controls width="100%"></video>
 
 > **Why this exists:** while studying *Scanning & Enumeration* for the CEH (Certified Ethical
 > Hacker) syllabus, the lab tooling assumed Windows. I use Ubuntu, so I built my own packet
@@ -137,7 +134,8 @@ linux-packet-builder/
 
 ## Contributing
 
-Issues and pull requests are welcome. For larger changes, please open an issue first.
+Issues and pull requests are welcome. For larger<img width="900" height="506" alt="demo" src="https://github.com/user-attachments/assets/c5b36e4b-f6cb-4044-a325-5a9a4e3ffa84" />
+ changes, please open an issue first.
 
 ## License
 
@@ -147,4 +145,3 @@ MIT. See [LICENSE](LICENSE).
 
 - [Scapy](https://scapy.net/) for the packet engine
 - [PyQt5](https://riverbankcomputing.com/software/pyqt/) for the GUI
-- Built with assistance from Claude (Anthropic) and reviewed and tested by the author
