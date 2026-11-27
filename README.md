@@ -6,6 +6,10 @@ Think of it as a Linux-native alternative to the Windows-only Colasoft Packet Bu
 
 ![Screenshot](docs/screenshot.png)
 
+## 🎥 Project Tutorial
+
+<video src="./docs/compressed.mp4" controls width="100%"></video>
+
 > **Why this exists:** while studying *Scanning & Enumeration* for the CEH (Certified Ethical
 > Hacker) syllabus, the lab tooling assumed Windows. I use Ubuntu, so I built my own packet
 > builder to see exactly how packets and TCP flags behave at the byte level.
